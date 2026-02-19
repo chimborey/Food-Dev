@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* font-group */
+.font-group {
+      font-size: 1.2rem;
+      text-transform: capitalize;
+      font-weight: bold;
+      color: oklch(14.1% 0.005 285.823);
+      font-family: "Gveret Levin", cursive;
+}
+
+/* span-group */
+.span-group {
+      font-size: 0.9rem;
+      text-transform: capitalize;
+      font-weight: bold;
+      color: oklch(14.1% 0.005 285.823);
+}
+
+/* font-title */
+.font-title {
+      font-size: 1.5rem;
+      text-transform: uppercase;
+      font-weight: bold;
+      color: oklch(14.1% 0.005 285.823);
+      font-family: "Gveret Levin", cursive;
+}
+
+/* font-text */
+.font-text {
+      font-size: 1rem;
+      text-transform: uppercase;
+      font-weight: bold;
+      color: oklch(14.1% 0.005 285.823);
+      transition: all 0.4s linear;
+      position: relative;
+      font-family: "Gveret Levin", cursive;
+}
+
+.font-text:hover {
+      transition-duration: 0.4s;
+      opacity: 0.4;
+      color: oklch(48.8% 0.243 264.376);
+}
+
+hr {
+      width: 0%;
+      position: absolute;
+      left: 0;
+      bottom: 0px;
+      transition: all 0.4s linear;
+      border: none;
+      outline: none;
+      height: 0;
+}
+
+.font-text:hover hr {
+      width: 100%;
+      left: 0;
+      height: 3px;
+      bottom: -5px;
+      background-color: oklch(79.5% 0.184 86.047);
+      transition-duration: 0.4s;
+}
+
+/* font-desc */
+.font-desc {
+      font-family: "Gveret Levin", cursive;
+      color: oklch(74.392% 0.00191 248.858);
+      font-size: 0.9rem;
+      margin-top: 10px;
+      margin-bottom: 10px;
+}
+
+.login {
+      width: 100px;
+      display: block;
+      padding: 4px 27px;
+      border: 1px solid oklch(79.5% 0.184 86.047);
+      border-radius: 17px;
+      outline: none;
+      transition: all 0.4s linear;
+      color: rgb(13, 12, 12);
+      text-transform: capitalize;
+      font-family: "SN Pro", sans-serif;
+      background-color: white;
+      font-size: 1.2rem;
+      transition: all 0.4s linear;
+}
+.login:hover{
+      background-color: oklch(79.5% 0.184 86.047);
+      transition-duration: 0.4s;
+      transform: rotate(2deg);
+}
+
+/* btn */
+.btn {
+      width: 150px;
+      display: block;
+      padding: 3px 27px;
+      border: 1px solid oklch(66.6% 0.179 58.318);
+      border-radius: 17px;
+      outline: none;
+      transition: all 0.4s linear;
+      color: oklch(66.6% 0.179 58.318);
+      text-transform: capitalize;
+      font-family: "SN Pro", sans-serif;
+      font-size: 1.2rem;
+      transition: all 0.3s linear;
+}
+.btn:hover {
+      background-color:oklch(66.6% 0.179 58.318);
+      transition-duration: 0.3s;
+      transform: rotate(2deg);
+      color: black;
+}
+/* hero */
+.font-hero {
+      font-size: 2.9rem;
+      font-family: "Gveret Levin", cursive;
+      color: oklch(73.7% 0.021 106.9);
+      text-transform: capitalize;
+}
+.shadow{
+      box-shadow: 1px 2px 7px rgb(212, 212, 212);
+      border: 2px;
+}
